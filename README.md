@@ -1,4 +1,4 @@
-# Pump Volume Bot Telegram - Production-Grade, Evidence-Backed ⚡📈
+# Pumpfun Volume Bot - Production-Grade, Not just Theory ⚡📈
 
 ## 🌊 Welcome to Pumpfun Volume Bot
 
@@ -11,16 +11,26 @@ It streamlines SPL token activity by:
 
 With its high-speed, multi-wallet strategy, Pumpfun VolumeX Bot gives your token activity a smooth, automated edge — no manual juggling required.
 
-## 🎥 Live Demo
+
+## ✅ Proof of Live Execution
+
+## 🎥 Live Video
 
 <div align="center">
 
-<video src="https://github.com/user-attachments/assets/b1240adc-2f47-4e22-acb8-539ccbed626c" 
+<video src="https://github.com/user-attachments/assets/16457fae-d5e7-4b10-ab77-dd985261899b" 
     controls 
     muted 
     style="max-height:640px; width:100%; border-radius: 10px;"> </video>
 
 </div>
+
+### 🖼️ Screenshots
+
+### 🔒 Private Repo Confirmation
+
+<img width="1200" alt="Transaction Screenshot 1" src="https://github.com/user-attachments/assets/4a33f522-6694-461a-8ebd-afbf92f3581b" />
+
 
 ## ✨ Features
 
